@@ -107,6 +107,7 @@ Melanjutkan pertemuan 8, fokus pada Spark SQL, DataFrame, Dataset, dan teknik op
 - Query optimization dengan Catalyst Optimizer
 - Engine eksekusi Tungsten
 - Best practice pemrosesan data skala besar
+- Teknik web scraping untuk akuisisi big data dari berbagai sumber terbuka secara profesional.
 
 10. **Aliran Data Berkelanjutan**
 
